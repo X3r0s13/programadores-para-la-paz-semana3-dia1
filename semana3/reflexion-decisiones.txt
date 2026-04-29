@@ -1,12 +1,13 @@
 Reflexión sobre decisiones responsables – Semana 3 Día 1
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: David Casanova
+Fecha: 28 de abril del 2026
+Nombre de la rama: david_casanova
 
 Escribe una reflexión de 6 a 8 líneas respondiendo:
 
-¿Por qué es importante tomar decisiones responsables antes de compartir información, publicar una propuesta o participar en una plataforma digital?
+¿Por qué es importante tomar decisiones responsables antes de compartir
+ información, publicar una propuesta o participar en una plataforma digital?
 
 En tu respuesta menciona al menos dos de estas ideas:
 
@@ -19,3 +20,12 @@ En tu respuesta menciona al menos dos de estas ideas:
 - convivencia en internet
 
 Respuesta:
+Antes de compartir información en una plataforma digital, es importante 
+tomar decisiones responsables porque una publicación puede influir en muchas personas. 
+La verificación de información permite comprobar que lo que se comparte sea verdadero 
+y confiable. Esto ayuda a la prevención de desinformación, que puede generar confusión 
+o afectar a otros usuarios. Además, usar un lenguaje claro facilita que el mensaje sea 
+entendido correctamente por todos. Estas acciones fortalecen la confianza comunitaria 
+entre quienes participan en internet. También favorecen la participación ciudadana, 
+ya que las personas pueden expresarse con mayor seguridad. Todo esto refleja responsabilidad 
+digital y promueve una mejor convivencia en internet.

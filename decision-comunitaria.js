@@ -1,12 +1,12 @@
-const propuesta = "Mejorar la comunicación del barrio"
+const propuesta = "Crear una jornada de limpieza del parque"
 let tieneLenguajeClaro = true
-let pideDatosNecesarios = true
+let beneficiaComunidad = true
 
-console.log("Revisión de propuesta comunitaria")
+console.log("Evaluación de propuesta comunitaria")
 console.log("Propuesta:", propuesta)
 
-if (tieneLenguajeClaro === true && pideDatosNecesarios === true) {
-  console.log("La propuesta está lista para ser compartida con la comunidad.")
+if (tieneLenguajeClaro === true && beneficiaComunidad === true) {
+  console.log("La propuesta puede presentarse a la comunidad.")
 } else {
-  console.log("La propuesta debe revisarse antes de compartirse.")
+  console.log("La propuesta necesita ajustes antes de compartirse.")
 }

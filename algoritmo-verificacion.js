@@ -1,12 +1,14 @@
-const fuente = "confiable"
-let informacionVerificada = true
+const mensaje = "Noticia en redes sociales"
+let revisarFuente = false
+let compararInformacion = true
 
-console.log("Algoritmo de verificación de información")
-console.log("Fuente revisada:", fuente)
-console.log("¿La información fue verificada?", informacionVerificada)
+console.log("Pasos para evitar la desinformación")
+console.log("Mensaje recibido", mensaje)
 
-if (informacionVerificada === true) {
-  console.log("La información puede compartirse con responsabilidad.")
+if (revisarFuente === true && compararInformacion === true) {
+  console.log("La información fue revisada correctamente.")
+  console.log("Se puede compartir con responsabilidad.")
 } else {
-  console.log("La información no debe compartirse todavía.")
+  console.log("La información necesita más revisión.")
+  console.log("No debe compartirse todavía.")
 }
